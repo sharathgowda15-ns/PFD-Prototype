@@ -1,1 +1,40 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Process Flow Diagram</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="toolbar">
+            <button id="save-btn" title="Save diagram (Ctrl+S)">Save</button>
+            <button id="load-btn" title="Load diagram">Load</button>
+            <button id="export-png-btn" title="Export as PNG">Export as PNG</button>
+            <button id="export-svg-btn" title="Export as SVG">Export as SVG</button>
+            <button id="export-json-btn" title="Export as JSON">Export as JSON</button>
+            <button id="clear-btn" title="Clear canvas">Clear</button>
+            <button id="undo-btn" title="Undo (Ctrl+Z)">Undo</button>
+            <button id="redo-btn" title="Redo (Ctrl+Y)">Redo</button>
+        </div>
+        <div class="main-content">
+            <div class="sidebar">
+                <h2>Shapes</h2>
+                <div class="shape" data-shape="rectangle" draggable="true">Rectangle</div>
+                <div class="shape" data-shape="circle" draggable="true">Circle</div>
+                <div class="shape" data-shape="diamond" draggable="true">Diamond</div>
+                <div class="shape" data-shape="arrow" draggable="true">Arrow</div>
+            </div>
+            <div class="canvas-container">
+                <canvas id="canvas"></canvas>
+            </div>
+            <div class="properties-panel">
+                <h2>Properties</h2>
+                <div id="properties-content"></div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
